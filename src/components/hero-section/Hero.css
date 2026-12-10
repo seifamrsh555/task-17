@@ -1,0 +1,205 @@
+.hero-section{
+    padding: 28px 120px;
+    background-image: linear-gradient(to right, #4248bd, #2b6cd4);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 27px;
+
+}
+
+section h1 {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 39px;
+}
+
+section p {
+    color: white;
+    letter-spacing: 1px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+section .Saving-style {
+    color: orangered;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+section h3 {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: lighter;
+    word-spacing: 2px;
+    font-size: 17px;
+
+}
+
+section .about-section {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+section h3 {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+section img {
+    width: 350px;
+
+}
+
+section .about-section span {
+    color: white;
+    word-spacing: 2px;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.content-heroSection {
+    display: flex;
+    align-items: center;
+    gap: 1.7rem;
+
+}
+
+.content-heroSection button {
+    padding: 12px 34px;
+    border-radius: 9px;
+    color: white;
+    border: none;
+    background-color: orange;
+    font-weight: 400;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.content-heroSection button:hover {
+    background-color: white;
+    color: #4248bd;
+
+}
+
+.content-heroSection h4 {
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+
+}
+
+.content span {
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.container-1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 17px;
+}
+
+.container-2 img {
+    width: 450px;
+}
+
+.content span {
+    color: orangered;
+    font-weight: 600;
+}
+
+
+/* responsive */
+
+/* tablet screen  */
+
+@media (max-width : 768px) {
+    .hero-section  {
+        padding: 25px 90px;
+        background-image: linear-gradient(to right, #4248bd, #2b6cd4);
+        background-position: 50% 50%;
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        gap: 27px;
+
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        /* justify-content: space-between; */
+    }
+
+    .container-2 {
+        display: flex;
+        justify-content: end;
+
+    }
+
+    .content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+
+    }
+
+    .content-heroSection {
+        display: flex;
+        align-items: center;
+        gap: 9rem;
+
+    }
+
+}
+
+/* mobile screen  */
+@media (max-width : 925px) {
+    .hero-section{
+        padding: 25px 70px;
+        background-image: linear-gradient(to right, #4248bd, #2b6cd4);
+        background-position: 50% 50%;
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        gap: 27px;
+
+    }
+
+    .content-heroSection {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: self-start;
+       
+        gap: 2rem;
+
+    }
+    .container-2 img {
+    width: 350px;
+}
+}

@@ -1,0 +1,15 @@
+.containerss {
+display: flex;
+ width: 100%;
+ /* padding: 28px 120px; */
+}
+.container1{
+    background-color: orangered;
+   width: 50%;
+}
+.container1 h2 {
+    color: white;
+}
+.container2 {
+    width: 50%;
+}
