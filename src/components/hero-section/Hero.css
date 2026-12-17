@@ -43,7 +43,7 @@ section .about-section {
     gap: 6px;
 }
 
-section h3 {
+section .hero-section-h3 {
     color: white;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }

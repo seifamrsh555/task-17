@@ -9,15 +9,11 @@ export default function HeroSection() {
                     <p> 🔥 Don't miss limited-time savings: <span className="Saving-style">Savings 20%</span></p>
                     <h1>Everything for <br /> Your Site to <br /> Succeed</h1>
                     <div className="about-section">
-                        <h3> Image from</h3>
+                        <h4 className="hero-section-h3"> Image from</h4>
                         <span>freepik</span>
                     </div>
                     <div className="content-heroSection">
                         <button>get started</button>
-                        <div className="content">
-                            <h4>Starting at only </h4>
-                            <span>$4.75/mo*</span>
-                        </div>
                     </div>
                 </div>
                 <div className="container-2">

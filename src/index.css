@@ -4,3 +4,98 @@
     box-sizing: border-box;
     text-transform: capitalize;
 }
+
+/* Tablet */
+@media (max-width: 992px) {
+    .section1 {
+        padding: 28px 50px;
+        gap: 25px;
+    }
+
+    .section1 img {
+        width: 45%;
+    }
+
+    .section1 h2 {
+        font-size: 23px;
+    }
+
+    .section1 p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    section img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .section1 {
+        flex-direction: column;
+        padding: 35px 25px;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .content1 {
+        width: 100%;
+        gap: 18px;
+    }
+
+    .section1 img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .section1 h2 {
+        font-size: 24px;
+    }
+
+    .section1 p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .about-section {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .hero-section-h3 {
+        font-size: 18px;
+    }
+
+    section img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .section1 {
+        padding: 25px 18px;
+        gap: 22px;
+    }
+
+    .section1 h2 {
+        font-size: 21px;
+    }
+
+    .section1 p {
+        font-size: 13px;
+    }
+
+    .hero-section-h3 {
+        font-size: 16px;
+    }
+
+    .about-section span {
+        text-underline-offset: 6px;
+    }
+}
